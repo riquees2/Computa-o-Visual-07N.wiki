@@ -29,7 +29,6 @@ Escolhi a aplicação, pois o mundo de games está cada vez maior, e como uma
 pessoa que está ligada a esse mundo, decidi fazer essa escolha.
 <br /><br />https://edisciplinas.usp.br/pluginfile.php/4434389/mod_resource/content/1/Computa%C3%A7%C3%A3o%20Gr%C3%A1fica.pdf<br />
 <br />https://www.inf.pucrs.br/manssour/Publicacoes/TutorialSib2006.pdf<br />
-<br />https://www.vivaolinux.com.br/artigo/O-desenvimento-da-computacao-graficaassociado-ao-dos-videogames?pagina=3<br />
 <br />https://repositorio.pgsscogna.com.br/bitstream/123456789/38955/1/LEONARDO_SOUZA_ANCHESCHI.pdf<br />
 <br /><br />
 - Processamento de Imagens:<br />
