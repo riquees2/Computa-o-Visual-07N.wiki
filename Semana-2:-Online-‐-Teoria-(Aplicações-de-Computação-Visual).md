@@ -46,7 +46,7 @@ Como abri uma conta recentemente em um banco digital, precisei enviar alguns
 documentos para serem analisados. Pesquisando um pouco mais sobre
 Processamento de Imagens, descobri que isso faz parte desta subárea de
 Computação Visual e decidi usar de exemplo.
-<br /><br />http://www.dsc.ufcg.edu.br/~hmg/disciplinas/graduacao/vc-2016.2/Rita-TutorialPDI.pdf<br />
+<br /><br />http://www.dsc.ufcg.edu.br/~hmg/disciplinas/graduacao/vc-2016.2/Rita-Tutorial-PDI.pdf<br />
 <br />https://app.uff.br/riuff/bitstream/handle/1/22773/TCC_Baggio_Luiz_de_Castro_e_Silva.pdf?sequence=1&isAllowed=y<br />
 <br />https://blog.codedojo.com.br/o-que-%C3%A9-processamento-de-imagens-ealgumas-aplica%C3%A7%C3%B5es-b7c71a6cfefb<br />
 <br />https://medium.com/senior/deep-learning-e-ocr-reconhecimento-dedocumentos-76c580ca93b1<br />
