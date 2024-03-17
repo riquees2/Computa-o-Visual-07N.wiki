@@ -16,3 +16,14 @@ A descrição do conteúdo do arquivo de uma imagem JPEG se dá pela estruturaç
 **Dados da imagem**: Os dados da imagem são armazenados após os segmentos de cabeçalho. Esses dados são comprimidos usando a codificação Huffman e a transformada discreta de cosseno (DCT). A compressão JPEG é uma forma de compressão com perdas, o que significa que alguma informação é perdida durante a compressão para reduzir o tamanho do arquivo.
 
 **Final do arquivo**: O arquivo termina com um marcador End Of Image (EOI) para indicar que não há mais dados.
+
+<br />REFERÊNCIAS:<br />
+https://en.wikipedia.org/wiki/JPEG#JPEG_compression
+
+https://docs.fileformat.com/image/jpeg/
+
+https://metacpan.org/dist/Image-MetaData-JPEG/view/lib/Image/MetaData/JPEG/Structures.pod
+
+https://tecnoblog.net/responde/o-que-e-jpeg/#:~:text=O%20JPEG%20%C3%A9%20um%20tipo,houvesse%20nenhum%20tipo%20de%20compacta%C3%A7%C3%A3o.
+
+https://www.lcs.poli.usp.br/~gstolfi/PPT/APTV0616.pdf
