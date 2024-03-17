@@ -1,3 +1,5 @@
+**Henrique Lee Amorim - 10389994**
+
 O JPEG é um tipo de imagem rasterizada, ou seja, é formado por blocos de pontos, com cada ponto representando um pixel.<br />
 A principal característica do formato é o suporte a compressão, que permite ao arquivo ter tamanho em bytes muito menor do que se não houvesse nenhum tipo de compactação.
 
